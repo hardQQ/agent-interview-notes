@@ -4,7 +4,7 @@
 
 ![Agent 架构：Harness 负责执行和约束，LLM 负责决策，工具结果返回 Agent Loop](architecture.png)
 
-## 面试时可以直接这样回答
+## 参考回答
 
 > 我会采用 LLM + Harness 的整体架构，以自主 Agent 为核心，使用 LangGraph 构建 Agent 执行引擎。
 >
