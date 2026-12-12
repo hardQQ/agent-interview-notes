@@ -2,8 +2,6 @@
 
 > 分类：Agent 原理与系统 · 架构设计
 
-![Agent 架构：Harness 负责执行和约束，LLM 负责决策，工具结果返回 Agent Loop](architecture.png)
-
 ## 参考回答
 
 > 我会采用 LLM + Harness 的整体架构，以自主 Agent 为核心，使用 LangGraph 构建 Agent 执行引擎。
@@ -27,3 +25,15 @@
 > 最后，通过 Langfuse 等工具实现全链路可观测性和 Agent 评测。
 >
 > 整体设计原则是：让 LLM 负责自主决策，让 Harness 提供执行能力和工程保障，同时通过程序约束保证安全性和可靠性。
+
+<p align="center">
+  <a href="assets/001-design-agent-from-scratch.png"><img src="assets/001-design-agent-from-scratch.png" width="720" alt="Agent 架构：LLM 负责决策，Harness 负责执行与约束；工具结果回到 Agent Loop"></a>
+</p>
+
+<table>
+  <tr>
+    <td>‹ 上一题 · 无</td>
+    <td><strong><a href="README.md">本分类目录</a></strong></td>
+    <td>下一题 · 暂未收录 ›</td>
+  </tr>
+</table>
