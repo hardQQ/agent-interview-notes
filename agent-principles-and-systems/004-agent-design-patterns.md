@@ -21,7 +21,7 @@
 > 这些模式不是互斥的。例如复杂任务可以先通过 Routing 选择处理方式，再由 Plan and Execute 制定全局计划，使用 ReAct 执行具体子任务，最后通过 Reflection 检查和修正结果。相互独立的子任务还可以并行执行。
 
 <p align="center">
-  <a href="assets/004-agent-design-patterns.svg"><img src="assets/004-agent-design-patterns.svg" width="720" alt="AI Agent 六种常用设计模式的核心流程、适用场景和组合示例"></a>
+  <a href="assets/004-agent-design-patterns.png"><img src="assets/004-agent-design-patterns.png" width="720" alt="AI Agent 六种常用设计模式的核心流程、适用场景和组合示例"></a>
 </p>
 
 <table>
